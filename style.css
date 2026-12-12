@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1b;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #0d162b;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+header span {
+    color: #00c8ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #00c8ff;
+}
+
+/* HOME */
+#home {
+    min-height: 480px;
+    padding: 140px 10%;
+    text-align: center;
+    background: linear-gradient(135deg, #101d3a, #063b61);
+}
+
+#home h2 {
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+#home p {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+button {
+    padding: 15px 30px;
+    background: #00c8ff;
+    border: none;
+    border-radius: 5px;
+    color: #080d1b;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+section:not(#home) {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #00c8ff;
+}
+
+section p {
+    line-height: 1.8;
+    color: #c5d0df;
+}
+
+/* SERVICES */
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: #111d35;
+    padding: 35px 25px;
+    border-radius: 12px;
+    width: 260px;
+    border: 1px solid #1b4161;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #00c8ff;
+}
+
+.service-card h3 {
+    color: #00c8ff;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #0d162b;
+    padding: 25px;
+    text-align: center;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    #home h2 {
+        font-size: 32px;
+    }
+}
+.whatsapp-button {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 15px 30px;
+    margin: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.whatsapp-button:hover {
+    background: #128C7E;
+}
